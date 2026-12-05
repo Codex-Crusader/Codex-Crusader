@@ -57,7 +57,7 @@ My best work, ranked by stars. Rarity updates itself every day.
 <!-- REPOS_START -->
 | Relic | Rarity | What it does | Links |
 |---|---|---|---|
-| **Digital Footprint Cleaner** | ![Legendary](https://img.shields.io/badge/%E2%98%85%2014-Legendary-F0A23A?style=flat-square) | Finds and erases your digital footprint across public websites. Flask, fully automated. | [code](https://github.com/Codex-Crusader/digital-footprint-cleaner) |
+| **Digital Footprint Cleaner** | ![Legendary](https://img.shields.io/badge/%E2%98%85%2015-Legendary-F0A23A?style=flat-square) | Finds and erases your digital footprint across public websites. Flask, fully automated. | [code](https://github.com/Codex-Crusader/digital-footprint-cleaner) |
 | **Rice-sauce-hair** | ![Epic](https://img.shields.io/badge/%E2%98%85%207-Epic-B784F2?style=flat-square) | Arch + Hyprland desktop with a local AI companion that plans, acts safely and hands hard tasks to Claude Code. | [code](https://github.com/Codex-Crusader/Rice-sauce-hair) · [post](https://codex-crusader.github.io/writing/local-ai-desktop-companion-hyprland/) |
 | **AZLite** | ![Epic](https://img.shields.io/badge/%E2%98%85%207-Epic-B784F2?style=flat-square) | AlphaZero-style chess engine in PyTorch that learns only from self-play. | [code](https://github.com/Codex-Crusader/azlite_type_chess_bot) · [post](https://codex-crusader.github.io/writing/alphazero-chess-engine-python/) |
 | **bruhswer** | ![Epic](https://img.shields.io/badge/%E2%98%85%206-Epic-B784F2?style=flat-square) | Hardened Edge with fail-closed startup and download quarantine. Says NOT ENFORCEABLE when it cannot. | [code](https://github.com/Codex-Crusader/bruhswer-the-homebrew-pseudo-browser) · [post](https://codex-crusader.github.io/writing/browser-hardening/) |
