@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="350"
      viewBox="0 0 820 350" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img"
-     aria-label="Character sheet for Codex-Crusader: level 22, 2124 contributions in the last year, 1049 commits, 70 stars, 3 day streak">
+     aria-label="Character sheet for Codex-Crusader: level 22, 2131 contributions in the last year, 1060 commits, 70 stars, 4 day streak">
   <rect width="820" height="350" rx="12" fill="#0A0806"/>
   <rect x="8" y="8" width="804" height="334" rx="8" fill="#15100B" stroke="#3B2E1E"/>
   <rect x="14" y="14" width="792" height="322" rx="6" fill="none" stroke="#D6A553" stroke-opacity="0.35"/>
@@ -16,31 +16,31 @@
   <text x="530" y="78" fill="#F3D48E" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" text-anchor="end">22</text>
 
   <rect x="36" y="88" width="494" height="6" rx="3" fill="#3B2E1E"/>
-  <rect x="36" y="88" width="118.6" height="6" rx="3" fill="#E8662C"/>
+  <rect x="36" y="88" width="153.1" height="6" rx="3" fill="#E8662C"/>
   <text x="36" y="110" fill="#BCAC8D" font-size="11">
-    2124 contributions this year · 76 XP to level 23
+    2131 contributions this year · 69 XP to level 23
   </text>
 
   <text x="36" y="142" fill="#D6A553" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="2">STR</text>
   <text x="80" y="142" fill="#BCAC8D" font-size="12">commits</text>
-  <text x="256" y="142" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">1049</text>
+  <text x="256" y="142" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">1060</text>
   <rect x="36" y="151" width="220" height="5" rx="2.5" fill="#3B2E1E"/>
-  <rect x="36" y="151" width="201.3" height="5" rx="2.5" fill="#D6A553"/>
+  <rect x="36" y="151" width="201.6" height="5" rx="2.5" fill="#D6A553"/>
   <text x="286" y="142" fill="#D6A553" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="2">DEX</text>
   <text x="330" y="142" fill="#BCAC8D" font-size="12">pull requests</text>
-  <text x="506" y="142" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">57</text>
+  <text x="506" y="142" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">62</text>
   <rect x="286" y="151" width="220" height="5" rx="2.5" fill="#3B2E1E"/>
-  <rect x="286" y="151" width="168.4" height="5" rx="2.5" fill="#D6A553"/>
+  <rect x="286" y="151" width="171.9" height="5" rx="2.5" fill="#D6A553"/>
   <text x="36" y="186" fill="#D6A553" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="2">INT</text>
   <text x="80" y="186" fill="#BCAC8D" font-size="12">repositories</text>
-  <text x="256" y="186" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">20</text>
+  <text x="256" y="186" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">21</text>
   <rect x="36" y="195" width="220" height="5" rx="2.5" fill="#3B2E1E"/>
-  <rect x="36" y="195" width="162.9" height="5" rx="2.5" fill="#D6A553"/>
+  <rect x="36" y="195" width="165.4" height="5" rx="2.5" fill="#D6A553"/>
   <text x="286" y="186" fill="#D6A553" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="2">WIS</text>
   <text x="330" y="186" fill="#BCAC8D" font-size="12">reviews given</text>
-  <text x="506" y="186" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">17</text>
+  <text x="506" y="186" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">19</text>
   <rect x="286" y="195" width="220" height="5" rx="2.5" fill="#3B2E1E"/>
-  <rect x="286" y="195" width="161.7" height="5" rx="2.5" fill="#D6A553"/>
+  <rect x="286" y="195" width="167.6" height="5" rx="2.5" fill="#D6A553"/>
   <text x="36" y="230" fill="#D6A553" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="2">CHA</text>
   <text x="80" y="230" fill="#BCAC8D" font-size="12">followers</text>
   <text x="256" y="230" fill="#EFE4CC" font-size="14" font-weight="600" text-anchor="end">19</text>
@@ -59,7 +59,7 @@
     <path d="M-3 46 L6 -6" stroke="#BCAC8D" stroke-width="4" stroke-linecap="round"/>
     <path d="M0 40 C-20 30 -14 10 -4 -2 C-6 14 4 16 4 4 C14 16 18 32 0 40 Z" fill="#E8662C"><animate attributeName="opacity" values="1;0.65;1;0.8;1" dur="1.6s" repeatCount="indefinite"/></path>
   </g>
-  <text x="690" y="152" fill="#F3D48E" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" text-anchor="middle">3</text>
+  <text x="690" y="152" fill="#F3D48E" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" text-anchor="middle">4</text>
   <text x="690" y="172" fill="#BCAC8D" font-size="12" text-anchor="middle">
     day bonfire streak
   </text>
@@ -67,24 +67,24 @@
     longest this year: 24 days
   </text>
   <text x="690" y="226" fill="#BCAC8D" font-size="12" text-anchor="middle">
-    80 issues opened
+    104 issues opened
   </text>
 
   <text x="36" y="278" fill="#BCAC8D" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="2">SCHOOLS OF MAGIC</text>
-  <rect x="36.0" y="290" width="551.2" height="8" fill="#3572A5"/>
-  <rect x="587.2" y="290" width="78.7" height="8" fill="#F1E05A"/>
-  <rect x="665.9" y="290" width="78.7" height="8" fill="#DEA584"/>
-  <rect x="744.6" y="290" width="39.4" height="8" fill="#E34C26"/>
+  <rect x="36.0" y="290" width="561.0" height="8" fill="#3572A5"/>
+  <rect x="597.0" y="290" width="74.8" height="8" fill="#F1E05A"/>
+  <rect x="671.8" y="290" width="74.8" height="8" fill="#DEA584"/>
+  <rect x="746.6" y="290" width="37.4" height="8" fill="#E34C26"/>
   <circle cx="40" cy="316" r="4" fill="#3572A5"/>
-  <text x="50" y="320" fill="#EFE4CC" font-size="12">Python 74%</text>
+  <text x="50" y="320" fill="#EFE4CC" font-size="12">Python 75%</text>
   <circle cx="136.0" cy="316" r="4" fill="#F1E05A"/>
-  <text x="146.0" y="320" fill="#EFE4CC" font-size="12">JavaScript 11%</text>
+  <text x="146.0" y="320" fill="#EFE4CC" font-size="12">JavaScript 10%</text>
   <circle cx="258.4" cy="316" r="4" fill="#DEA584"/>
-  <text x="268.4" y="320" fill="#EFE4CC" font-size="12">Rust 11%</text>
+  <text x="268.4" y="320" fill="#EFE4CC" font-size="12">Rust 10%</text>
   <circle cx="341.2" cy="316" r="4" fill="#E34C26"/>
   <text x="351.2" y="320" fill="#EFE4CC" font-size="12">HTML 5%</text>
 
   <text x="784" y="332" fill="#BCAC8D" fill-opacity="0.7" font-size="10" text-anchor="end">
-    rested at a bonfire 15 Dec 2026
+    rested at a bonfire 16 Dec 2026
   </text>
 </svg>
