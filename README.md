@@ -57,9 +57,9 @@ My best work, ranked by stars. Rarity updates itself every day.
 <!-- REPOS_START -->
 | Relic | Rarity | What it does | Links |
 |---|---|---|---|
-| **Digital Footprint Cleaner** | ![Legendary](https://img.shields.io/badge/%E2%98%85%2016-Legendary-F0A23A?style=flat-square) | Finds and erases your digital footprint across public websites. Flask, fully automated. | [code](https://github.com/Codex-Crusader/digital-footprint-cleaner) |
+| **Digital Footprint Cleaner** | ![Legendary](https://img.shields.io/badge/%E2%98%85%2015-Legendary-F0A23A?style=flat-square) | Finds and erases your digital footprint across public websites. Flask, fully automated. | [code](https://github.com/Codex-Crusader/digital-footprint-cleaner) |
 | **Rice-sauce-hair** | ![Epic](https://img.shields.io/badge/%E2%98%85%207-Epic-B784F2?style=flat-square) | Arch + Hyprland desktop with a local AI companion that plans, acts safely and hands hard tasks to Claude Code. | [code](https://github.com/Codex-Crusader/Rice-sauce-hair) · [post](https://codex-crusader.github.io/writing/local-ai-desktop-companion-hyprland/) |
-| **AZLite** | ![Epic](https://img.shields.io/badge/%E2%98%85%207-Epic-B784F2?style=flat-square) | AlphaZero-style chess engine in PyTorch that learns only from self-play. | [code](https://github.com/Codex-Crusader/azlite_type_chess_bot) · [post](https://codex-crusader.github.io/writing/alphazero-chess-engine-python/) |
+| **AZLite** | ![Epic](https://img.shields.io/badge/%E2%98%85%206-Epic-B784F2?style=flat-square) | AlphaZero-style chess engine in PyTorch that learns only from self-play. | [code](https://github.com/Codex-Crusader/azlite_type_chess_bot) · [post](https://codex-crusader.github.io/writing/alphazero-chess-engine-python/) |
 | **bruhswer** | ![Epic](https://img.shields.io/badge/%E2%98%85%206-Epic-B784F2?style=flat-square) | Hardened Edge with fail-closed startup and download quarantine. Says NOT ENFORCEABLE when it cannot. | [code](https://github.com/Codex-Crusader/bruhswer-the-homebrew-pseudo-browser) · [post](https://codex-crusader.github.io/writing/browser-hardening/) |
 | **Unstrung** | ![Rare](https://img.shields.io/badge/%E2%98%85%202-Rare-74AEF2?style=flat-square) | Local AI characters that remember you. Rust, Tauri and React; nothing leaves your machine. | [code](https://github.com/Codex-Crusader/unstrung) · [live](https://codex-crusader.github.io/unstrung/) · [post](https://codex-crusader.github.io/writing/rust-local-ai-memory-management/) |
 | **NCAA Predictor** | ![Rare](https://img.shields.io/badge/%E2%98%85%202-Rare-74AEF2?style=flat-square) | NCAA predictor: ESPN data, six models, data leakage removed, live dashboard. | [code](https://github.com/Codex-Crusader/Uni-basketball-ETL-pipeline) · [live](https://uni-basketball-etl-pipeline.onrender.com/) · [post](https://codex-crusader.github.io/writing/data-leakage-basketball-model/) |
@@ -68,7 +68,7 @@ My best work, ranked by stars. Rarity updates itself every day.
 <!-- REPOS_END -->
 
 <!-- RECENT_START -->
-**Recently forged:** [mobile-manipulator-ros2](https://github.com/Codex-Crusader/mobile-manipulator-ros2) (2026-12-18) · [devops-endterm-project](https://github.com/Codex-Crusader/devops-endterm-project) (2026-12-18) · [Rice-sauce-hair](https://github.com/Codex-Crusader/Rice-sauce-hair) (2026-12-14)
+**Recently forged:** [unstrung](https://github.com/Codex-Crusader/unstrung) (2026-12-19) · [mobile-manipulator-ros2](https://github.com/Codex-Crusader/mobile-manipulator-ros2) (2026-12-18) · [devops-endterm-project](https://github.com/Codex-Crusader/devops-endterm-project) (2026-12-18)
 <!-- RECENT_END -->
 
 All of it lives [here](https://github.com/Codex-Crusader?tab=repositories&sort=stargazers).
